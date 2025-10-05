@@ -88,17 +88,14 @@ export const portfolioData = {
     {
       title: 'Hydrochill',
       url: 'https://www.hydrochill.online/',
-      image: PlaceHolderImages.find((img) => img.id === 'hydrochill') as ImagePlaceholder,
     },
     {
       title: 'Alpine Tech HVAC',
       url: 'https://www.alpinetechhvac.com/',
-      image: PlaceHolderImages.find((img) => img.id === 'alpine-tech') as ImagePlaceholder,
     },
     {
       title: 'Patrick',
       url: 'https://patrick-seven-chi.vercel.app/',
-      image: PlaceHolderImages.find((img) => img.id === 'patrick') as ImagePlaceholder,
     },
   ],
 };

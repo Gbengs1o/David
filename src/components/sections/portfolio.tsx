@@ -1,10 +1,10 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { portfolioData } from "@/lib/data";
 import { Section } from "@/components/ui/section";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "../ui/button";
+import { Logo } from "../logo";
 
 export const Portfolio = () => {
   return (
@@ -16,15 +16,10 @@ export const Portfolio = () => {
         {portfolioData.projects.map((project, index) => (
           <Card key={index} className="group overflow-hidden">
             <CardHeader className="p-0">
-              <Link href={project.url} target="_blank" className="relative block h-48 w-full overflow-hidden">
-                <Image
-                  src={project.image.imageUrl}
-                  alt={project.image.description}
-                  fill
-                  className="object-cover transition-transform duration-300 group-hover:scale-105"
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  data-ai-hint={project.image.imageHint}
-                />
+              <Link href={project.url} target="_blank" className="relative block h-48 w-full overflow-hidden bg-card">
+                <div className="flex h-full items-center justify-center p-4">
+                  <Logo className="h-16 w-auto transition-transform duration-300 group-hover:scale-105" />
+                </div>
               </Link>
             </CardHeader>
             <CardContent className="p-4">
