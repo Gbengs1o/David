@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { Github, Linkedin, Mail, Phone } from 'lucide-react';
 import { profileData } from '@/lib/data';
 import { Button } from '@/components/ui/button';
-import { Avatar, AvatarFallback, AvatarImage } from '../ui/avatar';
+import { Avatar, AvatarFallback } from '../ui/avatar';
 
 export const Hero = () => {
   return (
@@ -50,11 +50,12 @@ export const Hero = () => {
             height={400}
             priority
             data-ai-hint={profileData.profilePicture.imageHint}
+            className="object-cover"
           />
           <AvatarFallback>{profileData.name.charAt(0)}</AvatarFallback>
         </Avatar>
-         <div className="absolute -bottom-2 -right-2 h-16 w-16 rounded-full bg-primary" />
-         <div className="absolute -top-2 -left-2 h-16 w-16 rounded-full bg-primary" />
+         <div className="absolute -bottom-2 -right-2 h-16 w-16 rounded-full bg-primary/80" />
+         <div className="absolute -top-2 -left-2 h-16 w-16 rounded-full bg-primary/80" />
       </div>
     </section>
   );
