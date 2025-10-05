@@ -15,9 +15,9 @@ export default function Home() {
           <div className="flex flex-col gap-24">
             <Hero />
             <Experience />
+            <Portfolio />
             <Education />
             <Skills />
-            <Portfolio />
           </div>
         </div>
       </main>
