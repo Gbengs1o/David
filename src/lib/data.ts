@@ -100,15 +100,5 @@ export const portfolioData = {
       url: 'https://patrick-seven-chi.vercel.app/',
       image: PlaceHolderImages.find((img) => img.id === 'patrick') as ImagePlaceholder,
     },
-    {
-      title: 'Buwa Trading Co Ltd',
-      url: 'https://nigeria24.me/buwa-trading-co-ltd?utm_source=otk-industries-nigeria-limited',
-      image: {
-        id: 'buwa-trading',
-        description: 'Buwa Trading Co Ltd website',
-        imageUrl: 'https://picsum.photos/seed/buwa/600/400',
-        imageHint: 'trading website'
-      },
-    }
   ],
 };
