@@ -32,12 +32,12 @@ export const experienceData = [
     url: 'https://dovekings.com/',
   },
   {
-    company: 'Getin2school.com',
-    title: 'OTK INDUSTRIES NIGERIA LIMITED',
+    company: 'OTK INDUSTRIES NIGERIA LIMITED',
+    title: 'Freelance Web Developer',
     date: '2021',
     location: 'Nigeria',
-    description: 'As a freelancer this was my very first webproject. First built in wordpress then later built using next.js currently on hold. i was to develop a website that helped students to study using Ai back when Ai was just freshout of the box.',
-    url: 'https://www.getin2school.com/',
+    description: 'As a freelancer, this was my very first web project. I was tasked to develop a website that helped students to study using AI, back when AI was just fresh out of the box. The project was initially built on WordPress and later rebuilt using Next.js.',
+    url: 'https://nigeria24.me/buwa-trading-co-ltd?utm_source=otk-industries-nigeria-limited',
   },
 ];
 
