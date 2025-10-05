@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
+import { CursorEffect } from '@/components/ui/cursor-effect';
 
 export const metadata: Metadata = {
   title: "David Ogunkoya's Portfolio",
@@ -23,6 +24,7 @@ export default function RootLayout({
         />
       </head>
       <body className="font-body antialiased">
+        <CursorEffect />
         {children}
         <Toaster />
       </body>

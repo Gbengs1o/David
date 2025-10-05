@@ -63,9 +63,12 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground cursor-none;
   }
   section {
     @apply scroll-mt-20;
+  }
+  a, button {
+    @apply cursor-none;
   }
 }
