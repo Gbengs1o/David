@@ -4,7 +4,6 @@ import { Experience } from '@/components/sections/experience';
 import { Education } from '@/components/sections/education';
 import { Skills } from '@/components/sections/skills';
 import { Portfolio } from '@/components/sections/portfolio';
-import { AiReview } from '@/components/sections/ai-review';
 import { Footer } from '@/components/footer';
 
 export default function Home() {
@@ -19,7 +18,6 @@ export default function Home() {
             <Education />
             <Skills />
             <Portfolio />
-            <AiReview />
           </div>
         </div>
       </main>
