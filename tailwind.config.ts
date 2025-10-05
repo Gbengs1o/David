@@ -62,6 +62,7 @@ export default {
           '4': 'hsl(var(--chart-4))',
           '5': 'hsl(var(--chart-5))',
         },
+        'deep-orange': '#FF5722',
       },
       borderRadius: {
         lg: 'var(--radius)',

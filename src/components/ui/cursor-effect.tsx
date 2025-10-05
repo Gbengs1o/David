@@ -40,7 +40,10 @@ export const CursorEffect = () => {
         />
       </div>
       <div
-        className="pointer-events-none fixed -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/10 blur-3xl"
+        className={cn(
+            "pointer-events-none fixed -translate-x-1/2 -translate-y-1/2 rounded-full blur-3xl transition-colors duration-300",
+            isHovering ? "bg-deep-orange/10" : "bg-primary/10"
+        )}
         style={{
           left: position.x,
           top: position.y,
