@@ -21,6 +21,7 @@ export const experienceData = [
     date: '04/2025',
     location: 'Remote',
     description: 'I was employed as a full-stack developer working remotely. I built WordPress sites for clients based on Figma designs, which can be seen on my portfolio site. I also led a small team of four to build a React Native app that helps individuals locate fuel stations in an area. This project can also be found on my site.',
+    url: 'https://www.smahile.com/',
   },
   {
     company: 'Dovekings',
@@ -28,6 +29,7 @@ export const experienceData = [
     date: '2023',
     location: 'Nigeria',
     description: 'This was my very first business, building one-page sites for local businesses back when I was still a student. After graduating, however, it evolved into my first AI company, which is still running today. I utilize AI and integrate it for automation and more. The company is still active, and I am currently taking jobs. Our site will receive an update by January 2026.',
+    url: 'https://dovekings.com/',
   },
   {
     company: 'Getin2school.com',
@@ -35,6 +37,7 @@ export const experienceData = [
     date: '2021',
     location: 'Nigeria',
     description: 'As a freelancer this was my very first webproject. First built in wordpress then later built using next.js currently on hold. i was to develop a website that helped students to study using Ai back when Ai was just freshout of the box.',
+    url: 'https://www.getin2school.com/',
   },
 ];
 
@@ -97,5 +100,15 @@ export const portfolioData = {
       url: 'https://patrick-seven-chi.vercel.app/',
       image: PlaceHolderImages.find((img) => img.id === 'patrick') as ImagePlaceholder,
     },
+    {
+      title: 'Buwa Trading Co Ltd',
+      url: 'https://nigeria24.me/buwa-trading-co-ltd?utm_source=otk-industries-nigeria-limited',
+      image: {
+        id: 'buwa-trading',
+        description: 'Buwa Trading Co Ltd website',
+        imageUrl: 'https://picsum.photos/seed/buwa/600/400',
+        imageHint: 'trading website'
+      },
+    }
   ],
 };

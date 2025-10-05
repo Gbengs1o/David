@@ -1,6 +1,8 @@
 import { Section } from "@/components/ui/section";
 import { experienceData } from "@/lib/data";
-import { Briefcase } from "lucide-react";
+import { Briefcase, ArrowUpRight } from "lucide-react";
+import Link from "next/link";
+import { Button } from "../ui/button";
 
 export const Experience = () => {
   return (
@@ -23,6 +25,14 @@ export const Experience = () => {
                 <span>{item.location}</span>
               </div>
               <p className="mt-2 text-sm text-muted-foreground">{item.description}</p>
+              {item.url && (
+                <Button variant="link" asChild className="p-0 h-auto self-start mt-2">
+                  <Link href={item.url} target="_blank">
+                    View Website
+                    <ArrowUpRight className="ml-1 h-4 w-4" />
+                  </Link>
+                </Button>
+              )}
             </div>
           </div>
         ))}
