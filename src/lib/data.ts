@@ -20,7 +20,7 @@ export const experienceData = [
     title: 'My First remote job as a fullstack developer',
     date: '04/2025',
     location: 'Remote',
-    description: 'I was employed as a full-stack developer working remotely. I built WordPress sites for clients based on Figma designs, which can be seen on my portfolio site. I also led a small team of four to build a React Native app that helps individuals locate fuel stations in an area. This project can also be found on my site.',
+    description: 'I was employed as a full-stack developer working remotely. I built WordPress sites for clients based on Figma designs, which can be seen on my portfolio site. I also led a small team of four to build a React Native app that helps individuals locate fuel stations in an area. This project can also be found on my githublink https://github.com/Gbengs1o.',
     url: 'https://www.smahile.com/',
   },
   {
