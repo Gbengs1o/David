@@ -28,24 +28,24 @@ export const CursorEffect = () => {
       <div
         className={cn(
           'pointer-events-none fixed -translate-x-1/2 -translate-y-1/2 rounded-full transition-transform duration-300 ease-out',
-          isHovering ? 'scale-150' : 'scale-100'
+          isHovering ? 'scale-[2.5]' : 'scale-100'
         )}
         style={{ left: position.x, top: position.y, zIndex: 9999 }}
       >
         <div
           className={cn(
-            'h-8 w-8 rounded-full bg-primary transition-all duration-300',
-            isHovering ? 'scale-125 opacity-50' : 'opacity-100'
+            'h-8 w-8 rounded-full border border-primary transition-all duration-300',
+            isHovering ? 'opacity-50' : 'opacity-100'
           )}
         />
       </div>
       <div
-        className="pointer-events-none fixed -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/20 blur-2xl"
+        className="pointer-events-none fixed -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/10 blur-3xl"
         style={{
           left: position.x,
           top: position.y,
-          width: '100px',
-          height: '100px',
+          width: '150px',
+          height: '150px',
           zIndex: 9998
         }}
       />
