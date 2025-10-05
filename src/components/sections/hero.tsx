@@ -4,6 +4,7 @@ import { Github, Linkedin, Mail, Phone } from 'lucide-react';
 import { profileData } from '@/lib/data';
 import { Button } from '@/components/ui/button';
 import { Avatar, AvatarFallback } from '../ui/avatar';
+import { Logo } from '../logo';
 
 export const Hero = () => {
   return (
@@ -43,19 +44,9 @@ export const Hero = () => {
       </div>
       <div className="relative">
         <Avatar className="h-48 w-48 lg:h-64 lg:w-64">
-           <Image
-            src={profileData.profilePicture.imageUrl}
-            alt={profileData.profilePicture.description}
-            width={400}
-            height={400}
-            priority
-            data-ai-hint={profileData.profilePicture.imageHint}
-            className="object-cover"
-          />
+           <Logo className="h-full w-full" />
           <AvatarFallback>{profileData.name.charAt(0)}</AvatarFallback>
         </Avatar>
-         <div className="absolute -bottom-2 -right-2 h-16 w-16 rounded-full bg-primary/80" />
-         <div className="absolute -top-2 -left-2 h-16 w-16 rounded-full bg-primary/80" />
       </div>
     </section>
   );
